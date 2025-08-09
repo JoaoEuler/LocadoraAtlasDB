@@ -1,0 +1,138 @@
+body {
+    background-color: rgb(238, 238, 238);
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+}
+
+/* Estilo específico para tabelas de dados */
+.cointainer_lista {
+    padding: 20% 67% 2% 10%;
+}
+
+.tabela-dados {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 30px;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.tabela-dados th {
+    background-color: #007777;
+    color: white;
+    padding: 10px;
+    text-align: left;
+}
+
+.tabela-dados td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+.tabela-dados tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.tabela-dados tr:hover {
+    background-color: #e0f7fa;
+}
+
+.secao {
+    width: 100%;
+    margin-bottom: 40px;
+    clear: both;
+    display: block;
+}
+
+.secao h2 {
+    margin-bottom: 10px;
+}
+
+.tabela-dados {
+    width: 100%;
+}
+
+
+.navbar {
+    width: 100%;
+    top: 0;
+    left: 0;
+    background-color: rgba(255, 255, 255, 0.2);
+    padding: 10px;
+    text-align: center;
+    position: fixed;
+    z-index: 100;
+}
+
+.navbar a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #2d3436;
+    font-weight: bold;
+}
+
+.form-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0% 35% 0% 35%;
+    min-height: calc(100vh - 60px); /* altura menos a navbar */
+}
+
+/* Caixa do formulário */
+.form-box {
+    background-color: white;
+    padding: 40px 30px;
+    border-radius: 15px;
+    width: 350px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Título */
+.form-title {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+/* Campos */
+.form-input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+    margin-bottom: 15px;
+    text-indent: 10px;
+    font-size: 14px;
+}
+
+/* Botão */
+.form-btn {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 25px;
+    background: linear-gradient(to right, #ff512f, #f09819);
+    color: white;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.form-btn:hover {
+    transform: scale(1.03);
+}
+
+
+.flash {
+    background-color: #ffc107;
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}

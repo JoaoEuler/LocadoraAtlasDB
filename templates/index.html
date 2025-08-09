@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Locadora</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <nav class="navbar">
+        <a href="/">Listar</a>
+        <a href="/cad_cliente">Cadastrar Cliente</a>
+        <a href="/cad_carro">Cadastrar Carro</a>
+        <a href="/cad_locacao">Cadastrar Locacao</a>
+    </nav>
+</head>
+<body>
+    <hr>
+    {% block content %}{% endblock %}
+</body>
+
+{% with messages = get_flashed_messages() %}
+  {% if messages %}
+    <ul>
+      {% for message in messages %}
+        <li>{{ message }}</li>
+      {% endfor %}
+    </ul>
+  {% endif %}
+{% endwith %}
+
+</html>

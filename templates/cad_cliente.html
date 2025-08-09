@@ -1,0 +1,20 @@
+{% extends "index.html" %}
+{% block content %}
+<div class="form-wrapper">
+    <div class="form-box">
+        <h2 class="form-title">Cadastrar Cliente</h2>
+        <form method="post" class="form">
+            <label>Nome</label>
+            <input type="text" name="nome" class="form-input" placeholder="Nome" required>
+
+            <label>CPF</label>
+            <input type="text" name="cpf" class="form-input" placeholder="CPF" required>
+
+            <label>Telefone</label>
+            <input type="text" name="telefone" class="form-input" placeholder="Telefone" required>
+
+            <button type="submit" class="form-btn">Cadastrar</button>
+        </form>
+    </div>
+</div>
+{% endblock %}

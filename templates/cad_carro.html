@@ -1,0 +1,20 @@
+{% extends "index.html" %}
+{% block content %}
+<div class="form-wrapper">
+    <div class="form-box">
+        <h2 class="form-title">Cadastrar Carro</h2>
+        <form method="post" class="form">
+            <label>Modelo</label>
+            <input type="text" name="modelo" class="form-input" placeholder="Modelo" required>
+
+            <label>Placa</label>
+            <input type="text" name="placa" class="form-input" placeholder="Placa" required>
+
+            <label>Ano</label>
+            <input type="text" name="ano" class="form-input" placeholder="Ano" required>
+
+            <button type="submit" class="form-btn">Cadastrar</button>
+        </form>
+    </div>
+</div>
+{% endblock %}

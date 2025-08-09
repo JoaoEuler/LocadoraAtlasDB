@@ -1,0 +1,23 @@
+{% extends "index.html" %}
+{% block content %}
+<div class="form-wrapper">
+    <div class="form-box">
+        <h2 class="form-title">Cadastrar Locação</h2>
+        <form method="post" class="form">
+            <label>CPF do cliente</label>
+            <input type="text" name="cliente_cpf" class="form-input" placeholder="CPF" required>
+
+            <label>Placa do carro</label>
+            <input type="text" name="carro_placa" class="form-input" placeholder="Placa" required>
+
+            <label>Quantidade de dias que ira alugar</label>
+            <input type="text" name="dias" class="form-input" placeholder="Quantidade de dias" required>
+
+            <label>Valor da diária</label>
+            <input type="text" name="diaria" class="form-input" placeholder="Valor da diaria" required>
+
+            <button type="submit" class="form-btn">Cadastrar</button>
+        </form>
+    </div>
+</div>
+{% endblock %}
